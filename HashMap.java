@@ -5,6 +5,9 @@ public class HashMap {
     public static void main(String[] args) {
         String s = "adeeba";
         Map<Character, Integer> hm = new LinkedHashMap<>();
-
+        // Count each character in the string and store it in the hashmap
+        for (char c : s.toCharArray()) {
+            hm.put(c, hm.getOrDefault(c, 0) + 1);
+        }
     }
 }
