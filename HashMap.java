@@ -1,3 +1,6 @@
+
+//Input: "adeeba"
+//Expected output: a-2 d-1 e-2 b-1
 import java.util.LinkedHashMap;
 import java.util.Map;
 
