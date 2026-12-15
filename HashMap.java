@@ -12,5 +12,8 @@ public class HashMap {
         for (char c : s.toCharArray()) {
             hm.put(c, hm.getOrDefault(c, 0) + 1);
         }
+        for (Map.Entry<Character, Integer> entry : hm.entrySet()) {
+            System.out.print(entry.getKey() + "-" + entry.getValue() + " ");
+        }
     }
 }
