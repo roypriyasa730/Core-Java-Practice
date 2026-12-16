@@ -12,6 +12,8 @@ public class HashMap {
         for (char c : s.toCharArray()) {
             hm.put(c, hm.getOrDefault(c, 0) + 1);
         }
+        // Print the characters and their counts in the order they appeared in the
+
         for (Map.Entry<Character, Integer> entry : hm.entrySet()) {
             System.out.print(entry.getKey() + "-" + entry.getValue() + " ");
         }
