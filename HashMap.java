@@ -18,5 +18,8 @@ public class HashMap {
             System.out.print(entry.getKey() + "-" + entry.getValue() + " ");
         }
 
+        for (Map<K,V>.entry(null, null))
+        for 
+
     }
 }
