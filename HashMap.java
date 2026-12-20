@@ -17,9 +17,7 @@ public class HashMap {
         for (Map.Entry<Character, Integer> entry : hm.entrySet()) {
             System.out.print(entry.getKey() + "-" + entry.getValue() + " ");
         }
-
-        for (Map<K,V>.entry(null, null))
-        for 
+        // Output: a-2 d-1 e-2 b-1
 
     }
 }
