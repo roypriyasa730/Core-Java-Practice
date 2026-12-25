@@ -19,6 +19,7 @@ public class MostFrequentChar {
                 mostFrequentChar = entry.getKey();
             }
         }
+        // Print the most frequent character and its count
         System.out.println(mostFrequentChar + "-" + maxCount);
     }
 }
